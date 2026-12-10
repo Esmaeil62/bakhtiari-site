@@ -97,6 +97,7 @@ nav a:hover::after{transform:scaleX(1)}
 .hero-in{position:absolute;inset:auto 0 0 0;z-index:2;padding-bottom:clamp(40px,8vh,90px)}
 .hero h1{font-size:clamp(2.7rem,1.4rem + 5.6vw,6.4rem);max-width:12ch;font-weight:800}
 .hero h1 em{font-style:normal;color:var(--hi)}
+.hero .cite{max-width:none;margin:16px 0 0;font-size:.82rem;font-weight:400;letter-spacing:.04em;color:rgba(255,255,255,.62)}
 .hero p{max-width:560px;font-size:clamp(1rem,.9rem + .4vw,1.2rem);color:rgba(255,255,255,.86);margin:22px 0 32px;font-weight:300}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero .eyebrow{color:#fff;margin-bottom:18px}
@@ -258,7 +259,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="cap" id="cap" aria-hidden="true"></div>
   <div class="hero-in"><div class="wrap">
     <span class="eyebrow" data-k="heroEye">اهواز · خوزستان</span>
-    <h1 id="h1" data-k="heroH" data-html>ساختمانی<br>که <em>می‌ماند.</em></h1>
+    <h1 id="h1" data-k="heroH" data-html><em>استحکام</em>،<br>کارایی، زیبایی.</h1>
+    <p class="cite" data-k="heroQ">ویتروویوس · «درباره‌ی معماری» · قرن یکم پیش از میلاد</p>
     <p data-k="heroP">طراحی سازه، نقشه‌های اجرایی و اجرای ساختمان‌های مسکونی، اداری و تجاری؛ با دقت مهندسی و سلیقه‌ای که در گذر سال‌ها کهنه نمی‌شود.</p>
     <div class="cta">
       <a class="btn btn-red" href="#contact"><span data-k="cta1">گفت‌وگو درباره‌ی پروژه</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
@@ -374,7 +376,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 const T={
 fa:{},
 en:{skip:"Skip to content",brand:"Bakhtiari Civil",n1:"Services",n2:"Projects",n3:"Process",n4:"Contact",
-heroEye:"Ahvaz · Khuzestan",heroH:"Buildings<br>that <em>endure.</em>",heroP:"Structural design, construction drawings and building works for residential, office and commercial projects — engineered with precision, designed to age well.",cta1:"Discuss your project",cta2:"View projects",
+heroEye:"Ahvaz · Khuzestan",heroH:"<em>Strength</em>,<br>utility, beauty.",heroQ:"Vitruvius · On Architecture · 1st century BC",heroP:"Structural design, construction drawings and building works for residential, office and commercial projects — engineered with precision, designed to age well.",cta1:"Discuss your project",cta2:"View projects",
 stEye:"About us",stP:"We build every building <b>twice</b>: once on paper, exact to the last millimetre — and once on site, <span>exactly as it was drawn.</span>",
 g1:"One team, one lead",g1p:"From design to handover, one person answers for every stage.",g2:"Built for Khuzestan",g2p:"Heat, humidity and saline soil are in the calculation from day one.",g3:"Clear with clients",g3p:"Straight reporting on progress, cost and time.",
 rvEye:"From drawing to reality",rvH:"Every line on paper,<br>a real wall",rvP:"Drag the handle. The drawing side is what we hand you before work begins; the other side is the result you expect.",rvA:"DRAWING",rvB:"REALITY",rvLabel:"Compare drawing and reality",
@@ -390,7 +392,7 @@ ctEye:"Contact",ctH:"Let's build<br>the next one <em>together.</em>",ctP:"Have a
 copy:"© Bakhtiari Civil Services Co.",note:"Images on this page are illustrative.",pause:"Pause slideshow",play:"Play slideshow",menu:"Menu",
 caps:["RESIDENTIAL","COMMERCIAL","OFFICE","VILLA"],st:{done:"Completed",draw:"Drawings",build:"Construction"}},
 ar:{skip:"الانتقال إلى المحتوى",brand:"عمران بختياري الجنوب",n1:"الخدمات",n2:"المشاريع",n3:"منهج العمل",n4:"اتصل بنا",
-heroEye:"الأهواز · خوزستان",heroH:"مبانٍ<br><em>تدوم.</em>",heroP:"التصميم الإنشائي والمخططات التنفيذية وتنفيذ المباني السكنية والمكتبية والتجارية؛ بدقة هندسية وذوق لا يبهت مع السنين.",cta1:"ناقش مشروعك معنا",cta2:"شاهد المشاريع",
+heroEye:"الأهواز · خوزستان",heroH:"<em>المتانة</em>،<br>المنفعة، الجمال.",heroQ:"فيتروفيوس · «في العمارة» · القرن الأول ق.م",heroP:"التصميم الإنشائي والمخططات التنفيذية وتنفيذ المباني السكنية والمكتبية والتجارية؛ بدقة هندسية وذوق لا يبهت مع السنين.",cta1:"ناقش مشروعك معنا",cta2:"شاهد المشاريع",
 stEye:"من نحن",stP:"نبني كل مبنى <b>مرتين</b>: مرة على الورق بدقة حتى آخر مليمتر، ومرة على الأرض <span>تمامًا كما رُسم.</span>",
 g1:"فريق واحد، مسؤول واحد",g1p:"من التصميم حتى التسليم، شخص واحد يجيب عن كل مرحلة.",g2:"مصمَّم لمناخ خوزستان",g2p:"الحرارة والرطوبة والتربة المالحة في الحساب منذ اليوم الأول.",g3:"شفافية مع العميل",g3p:"تقارير واضحة عن سير العمل والتكلفة والوقت.",
 rvEye:"من المخطط إلى الواقع",rvH:"كل خط على الورق<br>جدار حقيقي",rvP:"اسحب المقبض. جهة المخطط هي ما نسلّمه لك قبل بدء العمل، والجهة الأخرى هي النتيجة التي تنتظرها.",rvA:"المخطط",rvB:"الواقع",rvLabel:"مقارنة المخطط بالواقع",
